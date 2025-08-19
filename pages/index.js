@@ -9,10 +9,9 @@ export default function Home() {
         <title>{siteTitle}</title>
       </Head>
       <section className={utilStyles.headingMd}>
-        <p>I am Bern Ricel Musngi, I want to be a peelot.</p>
+        <p>I am Bern Ricel B. Musngi, I like reading webnovels, I listen to Lana Del Rey, and I want to be a pilot.</p>
         <p>
-          This is a sample website - you’ll be building a site like this on{' '}
-          <a href="https://nextjs.org/learn">our Next.js tutorial</a>.
+          In 5 years time, I see myself as homeless because AI will replace me.
         </p>
       </section>
     </Layout>
